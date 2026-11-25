@@ -3,7 +3,6 @@
 #set page(numbering: "1")
 #set par(justify: true)
 
-afefaf
 
 // Document title
 #align(center)[
@@ -37,5 +36,7 @@ afefaf
 #include "Chapters/Chapter_6.typ"
 
 #include "Chapters/Chapter_7.typ"
+
+#include "Chapters/Chapter_8.typ"
 
 #include "Chapters/Bibliography.typ"
