@@ -3,7 +3,7 @@
 Text goes here
 
 #block(
-  fill: blue.lighten(80%),
+  fill: rgb("#f5f5dc"),
   inset: 10pt,
 )[
 
@@ -128,7 +128,7 @@ Text goes here
 ]
 
 #block(
-  fill: blue.lighten(80%),
+  fill: rgb("#f5f5dc"),
   inset: 10pt,
 )[
 

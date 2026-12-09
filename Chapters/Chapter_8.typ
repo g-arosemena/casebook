@@ -4,7 +4,7 @@
 #set par(justify: true, spacing: 1.2em)
 
 #block(
-  fill: blue.lighten(80%),
+  fill: rgb("#f5f5dc"),
   inset: 10pt,
 )[
 
@@ -105,7 +105,7 @@ Accordingly, the application must be declared inadmissible, in accordance with A
 ]
 
 #block(
-  fill: blue.lighten(80%),
+  fill: rgb("#f5f5dc"),
   inset: 10pt,
 )[
 

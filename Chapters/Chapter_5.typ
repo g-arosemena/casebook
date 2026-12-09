@@ -2,7 +2,7 @@
 
 
 #block(
-  fill: blue.lighten(80%),
+  fill: rgb("#f5f5dc"),
   inset: 10pt,
 )[
 #heading(level: 2, outlined: true)[ECHR, Case of Eweida and Others vs. the United Kingdom]
@@ -738,7 +738,7 @@
 ]
 
 #block(
-  fill: blue.lighten(80%),
+  fill: rgb("#f5f5dc"),
   inset: 10pt,
 )[
 

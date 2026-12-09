@@ -15,7 +15,7 @@ It has been intimated that one must rely on proportionality analysis in the libe
 Navigating the world of Civil Liberties requires sensitivity and patience. Sensitivity to the idea that what appears to be the right balance between x and y is a reflection of our own biases and prejudices and not visible from the eyes of the underdog. Patience because the meaning and extent of civil liberties perhaps can only be ironed out through the passage of time.
 
 #block(
-  fill: blue.lighten(80%),
+  fill: rgb("#f5f5dc"),
   inset: 10pt,
 )[
 
@@ -384,7 +384,7 @@ Navigating the world of Civil Liberties requires sensitivity and patience. Sensi
 ]
 
 #block(
-  fill: blue.lighten(80%),
+  fill: rgb("#f5f5dc"),
   inset: 10pt,
 )[
 
@@ -1018,7 +1018,7 @@ Navigating the world of Civil Liberties requires sensitivity and patience. Sensi
 ]
 
 #block(
-  fill: blue.lighten(80%),
+  fill: rgb("#f5f5dc"),
   inset: 10pt,
 )[
 

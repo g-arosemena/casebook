@@ -5,7 +5,7 @@
 
 
 #block(
-  fill: blue.lighten(80%),
+  fill: rgb("#f5f5dc"),
   inset: 10pt,
 )[
 
@@ -64,7 +64,7 @@ To construe the words "within its territory" pursuant to their strict literal me
 ]
 
 #block(
-  fill: blue.lighten(80%),
+  fill: rgb("#f5f5dc"),
   inset: 10pt,
 )[
 #heading(level: 2, outlined: true)[ECHR, Case of Bankovich vs. Belgium and Others]

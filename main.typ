@@ -1,4 +1,4 @@
-#set text(font: "Times New Roman", size: 12pt)
+#set text(font: "PT Serif", size: 12pt)
 #set page(margin: 2.5cm)
 #set page(numbering: "1")
 #set par(justify: true)

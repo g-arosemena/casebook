@@ -20,7 +20,7 @@ It may be proposed that if anything, this dignitarian dimension seems to always 
 
 
 #block(
-  fill: blue.lighten(80%),
+  fill: rgb("#f5f5dc"),
   inset: 10pt,
 )[
 
@@ -506,7 +506,7 @@ It may be proposed that if anything, this dignitarian dimension seems to always 
 ]
 
 #block(
-  fill: blue.lighten(80%),
+  fill: rgb("#f5f5dc"),
   inset: 10pt,
 )[
 
@@ -699,7 +699,7 @@ It may be proposed that if anything, this dignitarian dimension seems to always 
 
 
 #block(
-  fill: blue.lighten(80%),
+  fill: rgb("#f5f5dc"),
   inset: 10pt,
 )[
 

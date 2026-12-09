@@ -20,7 +20,7 @@ Third, while case law is not technically binding in PIL, and thus not in IHRL, t
 One should be wary about exceptionalism about human rights; the idea that IHRL got it right, for once and for all, and that it can be its own self-contained, self-interpreting sphere, disconnected from the sometimes startling, local realities. There is also a loss of power here. Where one does not connect with local traditions, one loses the traction that rules need to be weighty in real life. I personally prefer to think that the international and the local must always be in dialogue, and thus would like to resist the idea that IHRL is fundamentally and exclusively international human rights.
 
 #block(
-  fill: blue.lighten(80%),
+  fill: rgb("#f5f5dc"),
   inset: 10pt,
 )[
 
@@ -137,7 +137,7 @@ One should be wary about exceptionalism about human rights; the idea that IHRL g
 
 
 #block(
-  fill: blue.lighten(80%),
+  fill: rgb("#f5f5dc"),
   inset: 10pt,
 )[
 
